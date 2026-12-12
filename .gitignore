@@ -1,0 +1,11 @@
+# simulation and build outputs
+sim/work/
+sim/work_xsim/
+build/
+*.vvp
+__pycache__/
+.Xil/
+vivado*.log
+vivado*.jou
+xsim*.log
+webtalk*
